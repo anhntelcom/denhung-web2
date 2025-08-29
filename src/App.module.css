@@ -1,0 +1,19 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(0deg, #fffbe8 0%, #a44a3f 100%);
+}
+
+.main {
+  flex: 1;
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+
+.loading {
+  text-align: center;
+  color: #a44a3f;
+  font-size: 1.5rem;
+  margin-top: 60px;
+}

@@ -1,0 +1,28 @@
+.section {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fffbe8;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(164,74,63,0.08);
+  padding: 2rem 1rem;
+  animation: fadeInUp 1s;
+}
+
+h2 {
+  color: #a44a3f;
+  font-family: "Roboto Slab", serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.content p {
+  font-size: 1.1rem;
+  color: #543d2f;
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}

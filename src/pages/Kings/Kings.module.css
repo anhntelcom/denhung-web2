@@ -1,0 +1,63 @@
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h2 {
+  color: #a44a3f;
+  font-family: "Roboto Slab", serif;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: #ffe4b5;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(164, 74, 63, 0.07);
+  padding: 1.2rem;
+  transition: transform 0.2s;
+  animation: fadeCard 0.8s;
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.02);
+  background: #ffd700;
+}
+
+h3 {
+  color: #a44a3f;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+span {
+  color: #543d2f;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+p {
+  color: #543d2f;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.note {
+  display: block;
+  color: #a44a3f;
+  font-size: 0.92rem;
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+@keyframes fadeCard {
+  from { opacity: 0; transform: scale(0.98);}
+  to { opacity: 1; transform: scale(1);}
+}

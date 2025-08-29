@@ -1,0 +1,259 @@
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #a44a3f 60%, #ffd700 100%);
+  color: #ffd700;
+  animation: fadeIn 1.2s ease;
+}
+
+.heroContent {
+  text-align: center;
+  max-width: 700px;
+  background: rgba(164, 74, 63, 0.7);
+  padding: 2.5rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(164,74,63,0.15);
+}
+
+h1 {
+  font-size: 2.6rem;
+  font-family: 'Roboto Slab', serif;
+  color: #ffd700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 10px #a44a3f33;
+  letter-spacing: 1px;
+}
+
+.heroContent p {
+  font-size: 1.15rem;
+  margin-top: 1rem;
+  color: #fffbe8;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  display: inline-block;
+  background: #ffd700;
+  color: #a44a3f;
+  padding: 0.8rem 2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(164,74,63,0.11);
+}
+.cta:hover {
+  background: #fffbe8;
+  color: #a44a3f;
+}
+
+/* Info section */
+.infoSection {
+  background: #fffbe8;
+  padding: 3rem 0 2rem 0;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.infoCard {
+  background: #ffe4b5;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(164,74,63,0.09);
+  padding: 1.5rem 1.2rem 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeCard 0.8s;
+  transition: transform 0.2s;
+}
+
+.infoCard:hover {
+  transform: scale(1.03) translateY(-4px);
+  background: #ffd700;
+}
+
+.infoCard img {
+  width: 100%;
+  max-width: 200px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 5px #a44a3f22;
+}
+
+.infoCard h2 {
+  color: #a44a3f;
+  font-size: 1.25rem;
+  font-family: 'Roboto Slab', serif;
+  margin-bottom: 0.7rem;
+}
+
+.infoCard p {
+  color: #543d2f;
+  font-size: 1rem;
+  margin-bottom: 0.7rem;
+  text-align: center;
+}
+
+.link {
+  color: #a44a3f;
+  background: #ffd700;
+  border-radius: 5px;
+  padding: 0.4rem 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  box-shadow: 0 1px 4px #a44a3f13;
+  transition: background 0.2s;
+}
+.link:hover {
+  background: #fffbe8;
+}
+
+/* Quick links */
+.quickLinkSection {
+  background: #a44a3f09;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.quickLinkSection h2 {
+  font-size: 1.5rem;
+  color: #a44a3f;
+  font-family: 'Roboto Slab', serif;
+  margin-bottom: 1.2rem;
+}
+
+.quickLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.quickLink {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #ffe4b5;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  width: 280px;
+  text-decoration: none;
+  color: #543d2f;
+  box-shadow: 0 2px 8px rgba(164,74,63,0.08);
+  transition: background 0.2s, transform 0.2s;
+  animation: fadeCard 0.7s;
+}
+
+.quickLink:hover {
+  background: #ffd700;
+  transform: scale(1.03);
+}
+
+.quickLink h3 {
+  margin: 0 0 0.3rem 0;
+  color: #a44a3f;
+  font-size: 1.1rem;
+  font-family: 'Roboto Slab', serif;
+}
+
+.quickLink p {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #543d2f;
+}
+
+/* CTA section */
+.ctaSection {
+  background: linear-gradient(90deg, #a44a3f 50%, #ffd700 100%);
+  color: #fffbe8;
+  padding: 2.5rem 1rem 2rem 1rem;
+  text-align: center;
+  margin-top: 2rem;
+  border-radius: 18px;
+  box-shadow: 0 3px 16px rgba(164,74,63,0.13);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  animation: fadeInUp 1s;
+}
+
+.ctaSection h2 {
+  color: #ffd700;
+  font-size: 1.3rem;
+  font-family: 'Roboto Slab', serif;
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  color: #fffbe8;
+  font-size: 1.07rem;
+  margin-bottom: 1.5rem;
+}
+
+.ctaLarge {
+  display: inline-block;
+  background: #ffd700;
+  color: #a44a3f;
+  padding: 1rem 2.5rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(164,74,63,0.12);
+}
+.ctaLarge:hover {
+  background: #fffbe8;
+  color: #a44a3f;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+@keyframes fadeCard {
+  from { opacity: 0; transform: scale(0.97);}
+  to { opacity: 1; transform: scale(1);}
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 1000px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+  .quickLinks {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .ctaSection {
+    padding: 2rem 0.5rem 1.5rem 0.5rem;
+  }
+  .heroContent {
+    padding: 1.3rem 0.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroContent h1 {
+    font-size: 1.5rem;
+  }
+  .ctaLarge {
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+  }
+}
